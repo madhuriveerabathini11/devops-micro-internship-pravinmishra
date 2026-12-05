@@ -77,7 +77,7 @@ Confirm the Book Review App loads through the public ALB DNS name.
 
 Paste your public ALB DNS name here:
 
-`Add your URL here`
+http://book-review-alb-123456789.ap-south-1.elb.amazonaws.com
 
 ---
 
@@ -91,13 +91,21 @@ Capture visual proof of every tier and load balancer.
 
 #### Web EC2
 
-Add your screenshot here.
+Web Tier EC2 instance name.
+Instance ID.
+Instance state (Running).
+Availability Zone.
+Public IP address (if assigned).
 
 ---
 
 #### App EC2
 
-Add your screenshot here.
+App Tier EC2 instance name.
+Instance ID.
+Instance state (Running).
+Availability Zone.
+Private IP address.
 
 ---
 
