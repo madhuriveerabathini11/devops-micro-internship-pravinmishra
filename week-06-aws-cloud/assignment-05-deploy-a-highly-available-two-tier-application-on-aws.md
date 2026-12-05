@@ -26,25 +26,28 @@ Build a VPC (10.0.0.0/16) with two public and two private subnets across two Ava
 
 #### Screenshot 2 — Subnets list showing four subnets and their Availability Zones
 
-Add your screenshot here.
+<img width="915" height="97" alt="image" src="https://github.com/user-attachments/assets/3f624ea7-d2d8-4f06-b2d2-a73d06f65aff" />
+
 
 ---
 
 #### Screenshot 3 — Public route table showing the Internet Gateway route and both public-subnet associations
+<img width="987" height="642" alt="image" src="https://github.com/user-attachments/assets/8da94af1-6813-41db-93b4-8908f7e39247" />
 
-Add your screenshot here.
 
 ---
 
 #### Screenshot 4 — Private route table showing the NAT Gateway route and both private-subnet associations
 
-Add your screenshot here.
+<img width="1542" height="756" alt="image" src="https://github.com/user-attachments/assets/3995dab7-49e4-48c0-a6b3-bf8e2a5c4b0a" />
+
 
 ---
 
 #### Screenshot 5 — NAT Gateway status showing Available and the Elastic IP
 
-Add your screenshot here.
+<img width="1102" height="215" alt="image" src="https://github.com/user-attachments/assets/c85fe58a-64d4-4c60-aaf6-75f817f318d1" />
+
 
 ---
 
