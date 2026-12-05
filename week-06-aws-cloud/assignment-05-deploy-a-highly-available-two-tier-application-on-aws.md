@@ -174,13 +174,14 @@ Confirm the application communicates with the RDS database through the ALB DNS n
 
 #### Screenshot 17 — Browser showing the application loaded through the ALB DNS name with the URL visible
 
-<img width="331" height="96" alt="image" src="https://github.com/user-attachments/assets/70803308-fa0c-4eb7-8921-8a8af48b8ca6" />
+<img width="942" height="267" alt="image" src="https://github.com/user-attachments/assets/b4afc53f-6bd7-4371-92f7-12649116793d" />
 
 ---
 
 #### Screenshot 18 — Proof of a database write through a UI message or database query output
 
-<img width="318" height="78" alt="image" src="https://github.com/user-attachments/assets/ec4e4db9-3a99-4fb7-9df1-e421b0280d7b" />
+<img width="992" height="167" alt="image" src="https://github.com/user-attachments/assets/471ce99e-6bc0-47e4-b4a0-5e08d5b8a8b1" />
+
 
 
 ---
