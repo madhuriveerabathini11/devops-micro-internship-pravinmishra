@@ -234,6 +234,7 @@ Summarize the VPC/subnet layout, the ALB and Auto Scaling Group setup, the priva
 
 #### Screenshot 23 — A simple architecture diagram, which may be hand-drawn, or an AWS console overview showing the components
 
+<img width="1257" height="620" alt="image" src="https://github.com/user-attachments/assets/16311291-9c60-4699-a132-0ac9e66ef258" />
 
 
 ---
@@ -242,20 +243,35 @@ Summarize the VPC/subnet layout, the ALB and Auto Scaling Group setup, the priva
 
 Summarize the VPC and subnets across the two Availability Zones.
 
-Write your answer here.
-
+Created a VPC named epicbook-vpc with CIDR block 10.0.0.0/16. Configured subnets across two Availability Zones to provide high availability.
+- Public Subnet 1: 10.0.1.0/24 in AZ-1.
+- Private DB Subnet 1: 10.0.2.0/24 in AZ-1.
+- Private DB Subnet 2: 10.0.3.0/24 in AZ-2.
+The public subnet supports the Application Load Balancer, while private subnets provide isolation for database resources.
+  
 Summarize the ALB and Auto Scaling Group setup.
 
-Write your answer here.
+Created an Application Load Balancer (ALB) to distribute incoming HTTP traffic across EC2 instances. Configured an Auto Scaling Group across two Availability Zones using a Launch Template.
+
+The Launch Template contains user data to install the web server, deploy the application, and configure database connectivity. The Auto Scaling Group maintains the required number of EC2 instances and automatically replaces unhealthy instances.
 
 Summarize the private Multi-AZ RDS setup.
 
-Write your answer here.
+Created an Amazon RDS MySQL database named epicbook-db inside the private DB subnet group. The subnet group includes private subnets from two different Availability Zones.
+
+Enabled private access by disabling public accessibility. Configured the RDS security group to allow MySQL traffic on port 3306 only from the EC2 security group. This improves database security and availability.
 
 Summarize the results of both high-availability tests.
 
-Write your answer here.
+Test A – EC2 Instance Failure:
 
+Terminated one EC2 instance to simulate an instance failure. The Auto Scaling Group detected the missing instance and automatically launched a replacement instance. The application continued to remain accessible through the Application Load Balancer.
+
+Test B – Availability Zone Failure:
+
+Simulated an Availability Zone impact by reducing or removing capacity in one AZ. The application remained accessible through the healthy Availability Zone, demonstrating the high-availability configuration.
+
+Conclusion: The EpicBook application architecture provides high availability through an Application Load Balancer, Auto Scaling Group, multiple Availability Zones, and a private RDS database.
 ---
 
 # LinkedIn Post (Required)
