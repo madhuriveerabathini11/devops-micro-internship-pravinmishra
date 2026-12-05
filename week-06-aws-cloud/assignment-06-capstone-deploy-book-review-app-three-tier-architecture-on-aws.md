@@ -20,7 +20,8 @@ Create an architecture diagram showing the custom VPC (10.0.0.0/16), the six sub
 
 #### Diagram image or link
 
-Add your diagram image or link here.
+<img width="1273" height="677" alt="image" src="https://github.com/user-attachments/assets/20309e50-ea21-4f74-b29a-d12be23b52a8" />
+
 
 ---
 
