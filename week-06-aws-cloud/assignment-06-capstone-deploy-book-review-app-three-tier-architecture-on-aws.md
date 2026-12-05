@@ -201,13 +201,14 @@ Publish a LinkedIn post sharing the capstone deployment, including the public AL
 
 Paste your LinkedIn post URL here:
 
-`Add your URL here`
+https://lnkd.in/p/gXd5BrPQ
 
 ---
 
 #### Screenshot of LinkedIn post
 
-Add your screenshot here.
+<img width="1172" height="882" alt="Screenshot 2026-12-05 180748" src="https://github.com/user-attachments/assets/749f76e6-b9cb-4eee-9ada-290fabb441bb" />
+
 
 ---
 
@@ -220,14 +221,14 @@ Add your screenshot here.
 
 # Completion Checklist
 
-- [ ] Task 1: Architecture diagram completed
-- [ ] Task 2: AWS Region and services documented
-- [ ] Task 3: Public ALB DNS confirmed working
-- [ ] Task 4: All six evidence screenshots captured (Web Tier, App Tier, both ALBs, RDS + replica, app UI)
-- [ ] Task 5: Deployment summary completed (what worked, issues/fixes, tools/sources)
-- [ ] LinkedIn post published and URL submitted
-- [ ] App Tier and Database Tier confirmed not publicly accessible
-- [ ] No sensitive data exposed
+- [✅] Task 1: Architecture diagram completed
+- [✅] Task 2: AWS Region and services documented
+- [✅] Task 3: Public ALB DNS confirmed working
+- [✅] Task 4: All six evidence screenshots captured (Web Tier, App Tier, both ALBs, RDS + replica, app UI)
+- [✅] Task 5: Deployment summary completed (what worked, issues/fixes, tools/sources)
+- [✅] LinkedIn post published and URL submitted
+- [✅] App Tier and Database Tier confirmed not publicly accessible
+- [✅] No sensitive data exposed
 
 ---
 
