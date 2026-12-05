@@ -20,7 +20,7 @@ Build a VPC (10.0.0.0/16) with two public and two private subnets across two Ava
 
 #### Screenshot 1 — VPC details showing CIDR 10.0.0.0/16
 
-Add your screenshot here.
+<img width="1911" height="601" alt="image" src="https://github.com/user-attachments/assets/7e1fb155-b3f0-4e48-96e6-6aecfdbde528" />
 
 ---
 
