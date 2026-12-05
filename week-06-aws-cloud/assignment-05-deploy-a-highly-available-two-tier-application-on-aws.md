@@ -61,19 +61,21 @@ Create `ha-alb-sg` (HTTP public), `ha-web-sg` (HTTP only from `ha-alb-sg`, SSH f
 
 #### Screenshot 6 — ALB Security Group inbound rules
 
-Add your screenshot here.
+<img width="1147" height="282" alt="Screenshot 2026-12-05 165103" src="https://github.com/user-attachments/assets/b14257a7-f040-4322-85c2-2cbc547ec11f" />
+
 
 ---
 
 #### Screenshot 7 — EC2 Security Group inbound rules showing the ALB Security Group reference and SSH from your IP
 
-Add your screenshot here.
+<img width="563" height="268" alt="Screenshot 2026-12-05 165125" src="https://github.com/user-attachments/assets/4e88f8f6-a368-4db1-a983-9750e43f74da" />
+
 
 ---
 
 #### Screenshot 8 — RDS Security Group inbound rule showing the database port allowed only from the EC2 Security Group
 
-Add your screenshot here.
+<img width="572" height="257" alt="Screenshot 2026-12-05 165136" src="https://github.com/user-attachments/assets/c916f3e3-53a0-4ee4-9cf5-b895d313d1b9" />
 
 ---
 
