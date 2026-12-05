@@ -110,13 +110,15 @@ Create a Launch Template whose user data installs the web-server runtime, deploy
 
 #### Screenshot 11 — Launch Template details showing that user data exists, including a visible snippet
 
-Add your screenshot here.
+<img width="471" height="227" alt="image" src="https://github.com/user-attachments/assets/8909b41a-8acd-4e8b-8deb-96181fcba387" />
+
 
 ---
 
 #### Screenshot 12 — A running instance created from the template showing that the application responds on port 80 through a local test or browser using its public IP
 
-Add your screenshot here.
+<img width="453" height="162" alt="image" src="https://github.com/user-attachments/assets/d3a396b8-39a8-4667-9eb4-d4344831c558" />
+
 
 ---
 
@@ -130,13 +132,14 @@ Create an internet-facing ALB across both public subnets with an HTTP listener a
 
 #### Screenshot 13 — ALB details showing two public subnets in two Availability Zones
 
-Add your screenshot here.
+<img width="485" height="182" alt="image" src="https://github.com/user-attachments/assets/8901a1bb-bf0d-4ae4-b443-eef15f0d54df" />
+
 
 ---
 
 #### Screenshot 14 — Target group showing at least one healthy target
 
-Add your screenshot here.
+<img width="487" height="182" alt="image" src="https://github.com/user-attachments/assets/ace7320d-ff92-4667-81b5-8036ca2f5441" />
 
 ---
 
@@ -150,7 +153,7 @@ Create an Auto Scaling Group from the Launch Template across both public subnets
 
 #### Screenshot 15 — Auto Scaling Group showing desired, minimum, and maximum capacity and the selected subnet Availability Zones
 
-Add your screenshot here.
+
 
 ---
 
