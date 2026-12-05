@@ -198,25 +198,29 @@ Test B: simulate an Availability Zone impact (stop, detach, or reduce desired ca
 
 #### Screenshot 19 — EC2 showing the terminated instance and the newly launched instance; timestamps are helpful
 
-Add your screenshot here.
+<img width="888" height="257" alt="image" src="https://github.com/user-attachments/assets/ef9010b3-5b5f-490b-9ec2-fbc98bdc3ce0" />
+
 
 ---
 
 #### Screenshot 20 — Target group showing healthy targets after replacement
 
-Add your screenshot here.
+<img width="492" height="215" alt="image" src="https://github.com/user-attachments/assets/520036f6-fffc-4faf-8678-4cd323c24853" />
+
 
 ---
 
 #### Screenshot 21 — Evidence that an instance was removed, detached, placed in Standby, or stopped in one Availability Zone
 
-Add your screenshot here.
+<img width="716" height="270" alt="image" src="https://github.com/user-attachments/assets/94416c32-f409-4218-9932-38c183f3614c" />
+
 
 ---
 
 #### Screenshot 22 — Browser showing that the ALB DNS endpoint still works during the change
 
-Add your screenshot here.
+<img width="655" height="237" alt="image" src="https://github.com/user-attachments/assets/e848e3d4-943c-4a79-bdfe-2dacff409176" />
+
 
 ---
 
@@ -230,7 +234,7 @@ Summarize the VPC/subnet layout, the ALB and Auto Scaling Group setup, the priva
 
 #### Screenshot 23 — A simple architecture diagram, which may be hand-drawn, or an AWS console overview showing the components
 
-Add your screenshot here.
+
 
 ---
 
