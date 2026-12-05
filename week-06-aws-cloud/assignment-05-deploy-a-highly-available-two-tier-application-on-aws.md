@@ -89,13 +89,14 @@ Launch a private, Multi-AZ RDS database (MySQL or PostgreSQL) using the private 
 
 #### Screenshot 9 — RDS summary showing Multi-AZ = Yes and Publicly accessible = No
 
-Add your screenshot here.
+<img width="1282" height="592" alt="image" src="https://github.com/user-attachments/assets/6072be9b-d505-416f-b63c-d8b82d1ee334" />
+
 
 ---
 
 #### Screenshot 10 — RDS connectivity section showing the DB Subnet Group and Security Group
 
-Add your screenshot here.
+<img width="987" height="627" alt="image" src="https://github.com/user-attachments/assets/16028bd7-5d0f-4b49-b1eb-5f10e94027a3" />
 
 ---
 
