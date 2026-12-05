@@ -110,15 +110,14 @@ Create a Launch Template whose user data installs the web-server runtime, deploy
 
 #### Screenshot 11 — Launch Template details showing that user data exists, including a visible snippet
 
-<img width="471" height="227" alt="image" src="https://github.com/user-attachments/assets/8909b41a-8acd-4e8b-8deb-96181fcba387" />
+<img width="385" height="192" alt="image" src="https://github.com/user-attachments/assets/1cddb911-fb37-4ff0-a0d5-d47134e6619f" />
 
 
 ---
 
 #### Screenshot 12 — A running instance created from the template showing that the application responds on port 80 through a local test or browser using its public IP
 
-<img width="453" height="162" alt="image" src="https://github.com/user-attachments/assets/d3a396b8-39a8-4667-9eb4-d4344831c558" />
-
+<img width="387" height="130" alt="image" src="https://github.com/user-attachments/assets/458fd835-b471-4519-adc5-8dbcb9d015d8" />
 
 ---
 
@@ -153,13 +152,15 @@ Create an Auto Scaling Group from the Launch Template across both public subnets
 
 #### Screenshot 15 — Auto Scaling Group showing desired, minimum, and maximum capacity and the selected subnet Availability Zones
 
+<img width="400" height="126" alt="image" src="https://github.com/user-attachments/assets/4d70c713-e8d2-4996-a327-552c88fbe484" />
+
 
 
 ---
 
 #### Screenshot 16 — EC2 instances list showing two running instances in different Availability Zones
 
-Add your screenshot here.
+<img width="405" height="110" alt="image" src="https://github.com/user-attachments/assets/d7efcfe8-bbaf-412b-9ec9-a5f86284989b" />
 
 ---
 
@@ -173,13 +174,14 @@ Confirm the application communicates with the RDS database through the ALB DNS n
 
 #### Screenshot 17 — Browser showing the application loaded through the ALB DNS name with the URL visible
 
-Add your screenshot here.
+<img width="331" height="96" alt="image" src="https://github.com/user-attachments/assets/70803308-fa0c-4eb7-8921-8a8af48b8ca6" />
 
 ---
 
 #### Screenshot 18 — Proof of a database write through a UI message or database query output
 
-Add your screenshot here.
+<img width="318" height="78" alt="image" src="https://github.com/user-attachments/assets/ec4e4db9-3a99-4fb7-9df1-e421b0280d7b" />
+
 
 ---
 
