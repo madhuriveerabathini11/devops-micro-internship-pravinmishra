@@ -36,6 +36,12 @@ Record the AWS Region used and list every AWS service used across networking, co
 **Region:**
 
 Asia Pacific (Mumbai) – ap-south-1
+
+
+---
+
+**Services:**
+
 1. Networking
 - Amazon VPC
 - Subnets (Public and Private)
@@ -56,11 +62,6 @@ Asia Pacific (Mumbai) – ap-south-1
 - Amazon RDS for MySQL
 - Multi-AZ Deployment
 - RDS Read Replica
----
-
-**Services:**
-
-Write your answer here.
 
 ---
 
