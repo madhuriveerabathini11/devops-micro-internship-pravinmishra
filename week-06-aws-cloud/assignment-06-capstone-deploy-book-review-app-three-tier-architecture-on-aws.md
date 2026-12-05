@@ -1,4 +1,4 @@
-# Assignment 6 — Capstone Assignment — Deploy Book Review App (Three-Tier Architecture) on AWS
+<img width="1566" height="592" alt="image" src="https://github.com/user-attachments/assets/7d688083-dcd8-4b4e-9745-477da1b420d4" /># Assignment 6 — Capstone Assignment — Deploy Book Review App (Three-Tier Architecture) on AWS
 
 Part of the DevOps Micro Internship (DMI) Cohort 3 with Agentic AI
 
@@ -91,45 +91,41 @@ Capture visual proof of every tier and load balancer.
 
 #### Web EC2
 
-Web Tier EC2 instance name.
-Instance ID.
-Instance state (Running).
-Availability Zone.
-Public IP address (if assigned).
+<img width="1566" height="592" alt="image" src="https://github.com/user-attachments/assets/bb705e92-8153-41d1-bb27-7881dd34573f" />
 
 ---
 
 #### App EC2
 
-App Tier EC2 instance name.
-Instance ID.
-Instance state (Running).
-Availability Zone.
-Private IP address.
+<img width="1100" height="737" alt="image" src="https://github.com/user-attachments/assets/2f153bb3-26f3-43e9-8f34-066725e767c5" />
+
 
 ---
 
 #### Public ALB
 
-Add your screenshot here.
+<img width="1182" height="700" alt="image" src="https://github.com/user-attachments/assets/6b5e0b06-4c14-4a8a-b0f5-35ac09af0b77" />
 
 ---
 
 #### Internal ALB
 
-Add your screenshot here.
+<img width="890" height="261" alt="image" src="https://github.com/user-attachments/assets/6b8dd950-f7ae-4b90-84da-d332b7478d82" />
+
 
 ---
 
 #### RDS + Replica
 
-Add your screenshot here.
+<img width="1643" height="392" alt="image" src="https://github.com/user-attachments/assets/b6f00148-6349-4233-927b-d7a75f6f6eca" />
+
 
 ---
 
 #### App UI proof
 
-Add your screenshot here.
+<img width="1127" height="612" alt="image" src="https://github.com/user-attachments/assets/abfa8498-b62e-4420-8e82-825fc2a423a0" />
+
 
 ---
 
@@ -143,19 +139,53 @@ Summarize what worked in the final deployment, the issues encountered and how ea
 
 **What worked:**
 
-Write your answer here.
+Successfully created an AWS VPC with public and private subnets across multiple Availability Zones.
+
+Configured security groups to allow only the required traffic between different tiers.
+
+Created a Public Application Load Balancer to distribute incoming web traffic.
+
+Configured an Internal Application Load Balancer to forward requests to the application tier.
+
+Successfully launched Web EC2 and App EC2 instances.
+
+Configured the Auto Scaling Group to maintain the required number of EC2 instances.
+
+Created a private Amazon RDS MySQL database with a read replica.
+
+Verified application connectivity through the load balancer and tested the application deployment.
 
 ---
 
 **Issues + fixes:**
 
-Write your answer here.
+Security Group Configuration: Initially, communication between tiers was not working correctly. Fixed it by updating inbound rules to allow traffic only from the appropriate security groups.
+
+EC2 Application Connectivity: The application was not responding initially. Fixed it by checking the EC2 instance status, application configuration, and required ports.
+
+Load Balancer Health Checks: Some targets were showing unhealthy status. Fixed this by checking the health check path, application service, and security group rules.
+
+Database Connectivity: The application faced database connection issues. Fixed them by verifying the RDS endpoint, database credentials, port 3306, and security group configuration.
+
+Auto Scaling: Verified instance replacement and availability by testing the Auto Scaling Group configuration and checking instance health.
 
 ---
 
 **Tools/sources used:**
 
-Write your answer here.
+Amazon AWS Management Console: Used to create and manage VPC, EC2, ALB, Auto Scaling Groups, Security Groups, and RDS.
+
+Amazon EC2: Used to launch and manage Web and App instances.
+
+Amazon RDS: Used to configure the MySQL database and read replica.
+
+AWS CloudWatch: Used to monitor instance metrics and troubleshoot deployment issues.
+
+Linux Terminal / SSH: Used to execute commands and check application services.
+
+AWS Official Documentation: Used to understand AWS services and resolve configuration issues.
+
+Google Search and ChatGPT: Used for researching errors, understanding configurations, and troubleshooting deployment problems.
 
 ---
 
