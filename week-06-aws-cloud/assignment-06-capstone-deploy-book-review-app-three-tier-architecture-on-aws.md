@@ -1,4 +1,4 @@
-<img width="1566" height="592" alt="image" src="https://github.com/user-attachments/assets/7d688083-dcd8-4b4e-9745-477da1b420d4" /># Assignment 6 — Capstone Assignment — Deploy Book Review App (Three-Tier Architecture) on AWS
+# Assignment 6 — Capstone Assignment — Deploy Book Review App (Three-Tier Architecture) on AWS
 
 Part of the DevOps Micro Internship (DMI) Cohort 3 with Agentic AI
 
