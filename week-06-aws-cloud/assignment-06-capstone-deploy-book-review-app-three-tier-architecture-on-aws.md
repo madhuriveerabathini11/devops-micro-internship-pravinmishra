@@ -35,8 +35,27 @@ Record the AWS Region used and list every AWS service used across networking, co
 
 **Region:**
 
-Write your answer here.
-
+Asia Pacific (Mumbai) – ap-south-1
+1. Networking
+- Amazon VPC
+- Subnets (Public and Private)
+- Internet Gateway (IGW)
+- NAT Gateway
+- Route Tables
+2. Compute
+- Amazon EC2
+- EC2 Launch Templates
+- EC2 Auto Scaling Groups
+3. Load Balancing
+- Application Load Balancer (Public ALB)
+- Internal Application Load Balancer
+4. Security
+- Amazon VPC Security Groups
+- AWS IAM
+5. Database
+- Amazon RDS for MySQL
+- Multi-AZ Deployment
+- RDS Read Replica
 ---
 
 **Services:**
