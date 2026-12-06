@@ -65,7 +65,8 @@ Create a `CLAUDE.md` in your workspace that tells Claude the audit script is rea
 
 #### Screenshot 3 — `CLAUDE.md` open in VS Code showing all four sections
 
-Add your screenshot here.
+<img width="1151" height="592" alt="image" src="https://github.com/user-attachments/assets/8c9913fc-036c-44c4-b633-603fb6f95a08" />
+
 
 ---
 
@@ -73,11 +74,17 @@ Add your screenshot here.
 
 **1. Why should Claude never be given permission to run `revoke-security-group-ingress` itself, even if the fix is obviously correct?**
 
-Write your answer here.
+Claude should never execute `aws ec2 revoke-security-group-ingress` itself because it directly modifies the AWS security group rules.
+
+Even if a security rule appears incorrect, removing it without human approval could block legitimate application traffic, interrupt services, or affect access to important resources.
+
+Therefore, Claude should only recommend the remediation command and allow the human to review and execute it after approval.
 
 **2. Which rule prevents Claude from claiming a finding that the report does not support?**
 
-Write your answer here.
+The Safety Rule that states "Do not claim a finding unless the report contains supporting evidence" prevents Claude from making unsupported claims.
+
+This ensures that every security or cost finding is based on actual evidence collected by the Bash audit script. It improves accuracy, reliability, and trust in the audit report.
 
 ---
 
