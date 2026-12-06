@@ -98,7 +98,8 @@ Ask Claude Code to propose a read-only audit plan covering five checks — S3 pu
 
 #### Screenshot 4 — Claude Code showing the five-check plan
 
-Add your screenshot here.
+<img width="1255" height="602" alt="image" src="https://github.com/user-attachments/assets/541e5795-1362-4ec8-b381-3a0a78303d2d" />
+
 
 ---
 
@@ -106,11 +107,13 @@ Add your screenshot here.
 
 **1. Which part of this task represents the Gather phase?**
 
-Write your answer here.
+The Gather phase involves collecting AWS resource information using read-only AWS CLI commands such as describe-, get-, and list-. These commands retrieve information about S3 buckets, EC2 instances, RDS databases, and security groups without modifying any resources.
 
 **2. Did every proposed command start with `describe-`, `get-`, or `list-`? Why does that matter?**
 
-Write your answer here.
+Yes, every proposed AWS CLI operation used read-only commands beginning with describe-, get-, or list-.
+
+This matters because these commands only retrieve information from AWS. They do not create, modify, or delete resources. This protects the live AWS environment and ensures that the audit process is safe.
 
 ---
 
