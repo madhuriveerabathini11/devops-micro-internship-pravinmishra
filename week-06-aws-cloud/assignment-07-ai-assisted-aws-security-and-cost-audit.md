@@ -216,13 +216,17 @@ Turn the script into a Claude Code skill named `/aws-audit` that runs the script
 
 #### Screenshot 10 — `SKILL.md` showing the frontmatter, tool restrictions, and safety rules
 
-Add your screenshot here.
+
+<img width="1202" height="672" alt="image" src="https://github.com/user-attachments/assets/a915c251-62ca-4fa1-87f5-fc87c1563bc7" />
+
 
 ---
 
 #### Screenshot 11 — `/aws-audit` output showing findings, cost/risk impact, and a recommended remediation command (or a clean report if your baseline passed everything)
 
-Add your screenshot here.
+
+<img width="820" height="627" alt="image" src="https://github.com/user-attachments/assets/4d85cabd-737c-44b6-9953-5a7cc81b5a3d" />
+
 
 ---
 
@@ -230,15 +234,15 @@ Add your screenshot here.
 
 **1. Why does this skill have Bash, Read, and Grep, but not Write?**
 
-Write your answer here.
+The skill uses Bash to execute the AWS audit script, Read to read the generated report, and Grep to search for specific findings such as PASS, WARN, and FAIL. Write permission is not included because the skill should only inspect and analyze AWS resources. This prevents it from modifying project files and helps maintain a read-only security approach.
 
 **2. What part is performed by Bash, and what part is performed by Claude?**
 
-Write your answer here.
+Bash executes the AWS audit script and performs the actual read-only AWS CLI checks. It collects information about AWS resources and generates a report containing PASS, WARN, and FAIL results. Claude reads the report, understands the findings, explains their meaning, estimates security risks and possible costs, and recommends remediation commands.
 
 **3. Why is estimating cost/risk impact something the AI adds on top of a plain PASS/FAIL script?**
 
-Write your answer here.
+A normal Bash script only checks predefined conditions and reports whether they pass or fail. It does not understand the business impact or explain the consequences of each issue. Claude adds intelligence by interpreting the findings, estimating potential financial costs and security risks, explaining why they matter, and suggesting appropriate solutions.
 
 ---
 
