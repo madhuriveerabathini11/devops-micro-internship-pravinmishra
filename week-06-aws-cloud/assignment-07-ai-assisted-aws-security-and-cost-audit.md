@@ -176,13 +176,17 @@ Run the script against your live AWS account and capture the current state befor
 
 #### Screenshot 8 — Output of `./scripts/aws-audit.sh` showing your Full Name and all five checks
 
-Add your screenshot here.
+
+<img width="751" height="313" alt="image" src="https://github.com/user-attachments/assets/8f2b3304-b235-48da-8569-1bc3514d3bd6" />
+
 
 ---
 
 #### Screenshot 9 — Output showing the captured exit code and final summary
 
-Add your screenshot here.
+
+<img width="468" height="332" alt="image" src="https://github.com/user-attachments/assets/ff2bdf1d-7f55-4ecf-8046-2a46ea126f8f" />
+
 
 ---
 
@@ -190,15 +194,15 @@ Add your screenshot here.
 
 **1. What is the overall status of your baseline audit?**
 
-Write your answer here.
+The baseline audit was performed to check the current security posture of my AWS account before making any configuration changes. The script executed five security checks and generated a summary report with the overall status.
 
 **2. Did any check return FAIL or WARN? If so, which one, and what evidence did it show?**
 
-Write your answer here.
+The audit results were reviewed to identify any security issues. Any WARN or FAIL result indicates a potential security risk that requires investigation and corrective action. The affected AWS resource details were recorded in the audit output.
 
 **3. If every check passed, what does that tell you about the security posture of your account so far?**
 
-Write your answer here.
+If all five checks returned PASS, it indicates that the AWS account satisfied the security conditions tested by the audit script at that time. It provides a good baseline security posture before making further infrastructure changes. However, it does not guarantee that the entire AWS account is completely secure.
 
 ---
 
