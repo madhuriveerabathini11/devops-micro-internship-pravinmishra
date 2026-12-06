@@ -129,19 +129,21 @@ Make it executable and confirm it has no syntax errors.
 
 #### Screenshot 5 — Top section of `aws-audit.sh` showing the variables and the checks array
 
-Add your screenshot here.
+<img width="906" height="487" alt="image" src="https://github.com/user-attachments/assets/a9f30ad2-51ad-4f93-a1ff-500c8d8a8591" />
+
 
 ---
 
 #### Screenshot 6 — One check function (for example `check_ssh_open_to_world`) showing the AWS CLI call and conditional
 
-Add your screenshot here.
+<img width="816" height="333" alt="image" src="https://github.com/user-attachments/assets/6cb1256b-c624-48f0-81af-70ac90402c3c" />
 
 ---
 
 #### Screenshot 7 — Output of `bash -n scripts/aws-audit.sh` and `ls -l scripts/aws-audit.sh`
 
-Add your screenshot here.
+<img width="796" height="265" alt="image" src="https://github.com/user-attachments/assets/af1bd949-1353-46fa-b822-df99594a192e" />
+
 
 ---
 
@@ -149,15 +151,18 @@ Add your screenshot here.
 
 **1. What is stored in the checks array, and how does the loop use it?**
 
-Write your answer here.
+The checks array stores the names of all five security check functions in the AWS audit script. The loop iterates through the array and executes each check function one by one. It collects the results and generates a final audit report showing PASS, WARN, or FAIL status.
 
 **2. Why does every AWS CLI call in this script use `--query` and `--output text` instead of parsing raw JSON?**
 
-Write your answer here.
+The --query option filters AWS CLI responses and extracts only the required information using JMESPath expressions. The --output text option converts the filtered results into simple text. This makes the script easier to read, process, and compare using Bash conditions without requiring additional JSON parsing tools.
 
 **3. Why does the script use different exit codes for HEALTHY, WARN, and FAIL?**
-
-Write your answer here.
+The script uses different exit codes to indicate the overall security status of the AWS environment.
+- HEALTHY (Exit code 0): All security checks passed successfully.
+- WARN (Exit code 1): Some security issues or warnings were detected that need attention.
+- FAIL (Exit code 2): Critical security problems were detected and require immediate action.
+Different exit codes help automation tools and CI/CD pipelines identify the audit result and take appropriate actions.
 
 ---
 
