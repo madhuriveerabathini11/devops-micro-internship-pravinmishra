@@ -24,13 +24,14 @@ Confirm your AWS CLI is authenticated and can see the S3 bucket, EC2 instance(s)
 
 #### Screenshot 1 — Output of `aws s3 ls`, the EC2 instance table, and the RDS instance table (blur the Account ID if visible)
 
-Add your screenshot here.
+<img width="1030" height="437" alt="Screenshot 2026-12-06 161117" src="https://github.com/user-attachments/assets/17e6fe36-a3dd-44f0-a21c-0c65ed7cefe4" />
 
 ---
 
 #### Screenshot 2 — Output of `pwd` and `find . -maxdepth 4 -type d | sort`
 
-Add your screenshot here.
+<img width="653" height="143" alt="Screenshot 2026-12-06 161130" src="https://github.com/user-attachments/assets/32659b0f-cd07-40bf-b613-ebcb2fff0b5b" />
+
 
 ---
 
@@ -38,11 +39,19 @@ Add your screenshot here.
 
 **1. Which resources from this week's earlier assignments did you see in the listings?**
 
-Write your answer here.
+I verified my AWS resources using the AWS CLI. I checked the S3 buckets, EC2 instances, and RDS database instances created during the previous week's assignments.
+
+The S3 listing displayed my existing buckets, the EC2 listing showed the available instance IDs and their states, and the RDS listing displayed my database instance identifiers and statuses.
+
+This helped me confirm the availability of my previously created AWS infrastructure.
 
 **2. Why must you confirm your resources exist before writing an audit script against them?**
 
-Write your answer here.
+Confirming that AWS resources exist before writing an audit script is important because it ensures that the script works with the correct infrastructure.
+
+It helps avoid errors caused by missing resources, incorrect resource IDs, or unavailable services. It also ensures that the audit script collects accurate information and produces reliable reports.
+
+Therefore, verifying resources is an important first step in AWS auditing and infrastructure management.
 
 ---
 
