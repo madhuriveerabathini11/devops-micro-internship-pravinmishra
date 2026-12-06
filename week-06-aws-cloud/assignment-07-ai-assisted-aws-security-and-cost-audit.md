@@ -380,8 +380,7 @@ Submit only your Google Doc link.
 
 Based on the instructions and tasks above, submit your completed document with all required explanations, screenshots, reports, script file, skill file, and GitHub URL.
 
-https://docs.google.com/document/u/0/create?utm_source=chatgpt.com
-
+https://docs.google.com/document/d/12eMlwC7u12fGxkOaupawPHofXuP9lcCQzVgeBJmAOQ0/edit?tab=t.0
 
 
 ---
