@@ -20,7 +20,8 @@ Create the Azure Resource Group `react-app-rg` in a region close to you.
 
 #### Screenshot 1 — Resource Group overview showing the name and region
 
-Add your screenshot here.
+<img width="1468" height="622" alt="Screenshot 2026-12-07 203550" src="https://github.com/user-attachments/assets/412b0fc3-4d1d-4de3-8659-19f1010348d4" />
+
 
 ---
 
@@ -34,13 +35,14 @@ Create an Ubuntu 20.04 LTS VM (size B1s) with a Network Security Group allowing 
 
 #### Screenshot 2 — Azure VM overview page showing the VM name, Resource Group, and region
 
-Add your screenshot here.
+<img width="1251" height="460" alt="Screenshot 2026-12-07 204253" src="https://github.com/user-attachments/assets/db2b2651-80c4-403c-8d45-18933616a4df" />
 
 ---
 
 #### Screenshot 3 — Network Security Group inbound rules showing ports 22 and 80 allowed
 
-Add your screenshot here.
+<img width="692" height="348" alt="Screenshot 2026-12-07 204320" src="https://github.com/user-attachments/assets/9c88ef2c-22b5-4193-80cf-33ea0f0e99a1" />
+
 
 ---
 
@@ -54,7 +56,8 @@ Connect to the VM over SSH and confirm the Linux prompt is visible.
 
 #### Screenshot 4 — Terminal showing a successful SSH login with the prompt visible
 
-Add your screenshot here.
+<img width="1241" height="616" alt="image" src="https://github.com/user-attachments/assets/c04e641c-a828-4bb1-b768-045615d49d6c" />
+
 
 ---
 
