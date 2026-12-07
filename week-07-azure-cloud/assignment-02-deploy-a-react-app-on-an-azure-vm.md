@@ -71,7 +71,8 @@ Update Ubuntu and install Git, Node.js, and npm.
 
 #### Screenshot 5 — Terminal output showing `node -v` and `npm -v`
 
-Add your screenshot here.
+<img width="1266" height="253" alt="image" src="https://github.com/user-attachments/assets/f13a6267-61c2-4018-ad2b-18ea3b742f58" />
+
 
 ---
 
