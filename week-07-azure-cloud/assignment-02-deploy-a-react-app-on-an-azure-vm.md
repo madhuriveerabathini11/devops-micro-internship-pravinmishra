@@ -86,7 +86,7 @@ Clone `my-react-app`, install dependencies, and run `npm run build` to produce t
 
 #### Screenshot 6 — Terminal showing successful `npm run build` completion and `ls -la build` output
 
-Add your screenshot here.
+<img width="812" height="521" alt="image" src="https://github.com/user-attachments/assets/dc0c4dd9-14e6-40c8-a04d-59b21eb4d5ec" />
 
 ---
 
