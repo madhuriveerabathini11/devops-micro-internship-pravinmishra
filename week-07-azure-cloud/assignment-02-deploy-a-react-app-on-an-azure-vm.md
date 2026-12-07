@@ -100,7 +100,8 @@ Install Nginx and configure it to serve the `build/` directory with `try_files $
 
 #### Screenshot 7 — Successful `sudo nginx -t` output
 
-Add your screenshot here.
+<img width="1212" height="52" alt="image" src="https://github.com/user-attachments/assets/052d2d34-6100-46cb-9f1c-26ab414dbeb1" />
+
 
 ---
 
