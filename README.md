@@ -88,8 +88,8 @@ This is not a course. It is an internship-style program — real deployments, re
 -- Week 06 → AWS Cloud --
 -- [![Week 06 – AWS](./badges/week-06.svg)](./week-06-aws-cloud/) --
 
-<!-- Week 07 → Azure Cloud -->
-<!-- [![Week 07 – Azure](./badges/week-07.svg)](./week-07-azure-cloud/) -->
+-- Week 07 → Azure Cloud --
+-- [![Week 07 – Azure](./badges/week-07.svg)](./week-07-azure-cloud/) --
 
 <!-- Week 08 → Terraform -->
 <!-- [![Week 08 – Terraform](./badges/week-08.svg)](./week-08-terraform/) -->
@@ -137,7 +137,7 @@ This is not a course. It is an internship-style program — real deployments, re
 | 04 | Git & GitHub | ✅ Completed | ✅ Solved | https://www.linkedin.com/posts/madhuri-veerabathini-094521434_dmibypravinmishra-devops-git-share-7516168205120319488-3Tz4/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAG22JTAB1_eYQ7yvaGfZgC6yVAu4REytxjY | https://medium.com/@madhuriveerabathini11/week-04-git-github-my-devops-micro-internship-journey-78872c2ad294?sharedUserId=madhuriveerabathini11 |
 | 05 | DevOps Lifecycle & Agile |  ✅ Completed | ✅ Solved | https://www.linkedin.com/posts/madhuri-veerabathini-094521434_devops-agenticai-jira-share-7519787039257538560-xkst/?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7519787039949709312&highlightedUpdateType=SOCIAL_SHARE&origin=SOCIAL_SHARE&utm_source=share&utm_medium=member_desktop&rcm=ACoAAG22JTAB1_eYQ7yvaGfZgC6yVAu4REytxjY | https://medium.com/@madhuriveerabathini11/building-an-ai-assisted-sprint-health-report-using-jira-mcp-dmi-cohort-3-9f58ae81015e?sharedUserId=madhuriveerabathini11 |
 | 06 | AWS Cloud | ✅ Completed | ✅ Solved | https://www.linkedin.com/posts/madhuri-veerabathini-094521434_dmibypravinmishra-aws-devops-share-7535306843439685633-ZKKT/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAG22JTAB1_eYQ7yvaGfZgC6yVAu4REytxjY | https://medium.com/@madhuriveerabathini11/week-06-my-aws-cloud-devops-journey-from-cloud-deployment-to-ai-assisted-security-auditing-5c36c4ed5c79?sharedUserId=madhuriveerabathini11 |
-| 07 | Azure Cloud | ⬜ Not Started | ⏳ Pending | — | — |
+| 07 | Azure Cloud | ✅ Completed |  ✅ Solved | https://lnkd.in/p/dFDnSUEp| — |
 | 08 | Terraform | ⬜ Not Started | ⏳ Pending | — | — |
 | 09 | Ansible | ⬜ Not Started | ⏳ Pending | — | — |
 | 10 | Azure DevOps (CI/CD) | ⬜ Not Started | ⏳ Pending | — | — |
