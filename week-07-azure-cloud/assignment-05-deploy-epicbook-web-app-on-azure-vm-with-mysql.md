@@ -20,19 +20,20 @@ Create a VNet (10.0.0.0/16) with a public subnet (10.0.1.0/24) for the VM and a 
 
 #### Screenshot 1 — Virtual Network overview showing the 10.0.0.0/16 address space and both subnets
 
-Add your screenshot here.
+<img width="1232" height="740" alt="image" src="https://github.com/user-attachments/assets/9de18cb2-9bfb-470e-858a-ac55e2b75138" />
+
 
 ---
 
 #### Screenshot 2 — Public and private NSG inbound rules showing ports 80, 22, and restricted 3306 access
 
-Add your screenshot here.
+<img width="1250" height="672" alt="image" src="https://github.com/user-attachments/assets/c6b87552-d167-4cf9-8313-592f36a2416c" />
 
 ---
 
 #### Screenshot 3 — Public IP and Network Interface association for the Virtual Machine
 
-Add your screenshot here.
+<img width="1266" height="702" alt="image" src="https://github.com/user-attachments/assets/ce2b2eae-0baa-443a-a442-fd4aa7c895b2" />
 
 ---
 
@@ -46,13 +47,14 @@ Launch an Ubuntu 22.04 LTS VM (Standard B1s or equivalent) in the public subnet,
 
 #### Screenshot 4 — Virtual Machine overview showing Ubuntu, size, public IP, and subnet
 
-Add your screenshot here.
+<img width="1257" height="692" alt="image" src="https://github.com/user-attachments/assets/38c2b110-457c-4420-8072-3ab5cc95f815" />
+
 
 ---
 
 #### Screenshot 5 — Terminal showing successful software installation or installed-version checks
 
-Add your screenshot here.
+<img width="610" height="351" alt="image" src="https://github.com/user-attachments/assets/f0dc51af-b2b5-4ee8-a47f-59dea27e7194" />
 
 ---
 
@@ -66,19 +68,21 @@ Clone the EpicBook repository, install dependencies, build the frontend, configu
 
 #### Screenshot 6 — Terminal showing the EpicBook repository cloned and dependencies installed
 
-Add your screenshot here.
+<img width="487" height="215" alt="image" src="https://github.com/user-attachments/assets/db8b4087-0543-4aa5-8c71-2e8b1fe73af3" />
+
 
 ---
 
 #### Screenshot 7 — Nginx configuration or service status proving the frontend is configured to be served
 
-Add your screenshot here.
+<img width="838" height="457" alt="image" src="https://github.com/user-attachments/assets/887d0531-94be-462f-8de4-2fb2dbd7f3d9" />
+
 
 ---
 
 #### Screenshot 8 — Backend process or listening-port evidence (without exposing environment-variable secrets)
 
-Add your screenshot here.
+<img width="762" height="278" alt="image" src="https://github.com/user-attachments/assets/8e359831-8454-4614-87de-6fdb2d1add28" />
 
 ---
 
@@ -92,19 +96,22 @@ Create a private Azure Database for MySQL Flexible Server (VNet Integration) in 
 
 #### Screenshot 9 — MySQL Flexible Server overview showing Private access (VNet Integration)
 
-Add your screenshot here.
+<img width="1227" height="720" alt="image" src="https://github.com/user-attachments/assets/3f5c2a60-5ecf-43c9-a252-82a3521d63d0" />
+
 
 ---
 
 #### Screenshot 10 — Networking configuration showing the private subnet and restricted access
 
-Add your screenshot here.
+<img width="1205" height="731" alt="image" src="https://github.com/user-attachments/assets/a908f0fd-c482-4692-9fe0-db2d7fef4b0a" />
+
 
 ---
 
 #### Screenshot 11 — MySQL Client output showing the EpicBook database or imported tables (no password visible)
 
-Add your screenshot here.
+<img width="657" height="493" alt="image" src="https://github.com/user-attachments/assets/4310051d-2e60-4621-877b-7d87d4c5a92b" />
+
 
 ---
 
@@ -118,13 +125,15 @@ Confirm the EpicBook application loads through the VM's public IP and that viewi
 
 #### Screenshot 12 — Browser showing the EpicBook application with the Virtual Machine public IP visible
 
-Add your screenshot here.
+<img width="1197" height="733" alt="image" src="https://github.com/user-attachments/assets/cd72e6cc-9e35-4deb-bb9a-ace865b3c2bb" />
+
 
 ---
 
 #### Screenshot 13 — Proof of a successful database-backed action (viewing products, adding to cart, or placing an order)
 
-Add your screenshot here.
+<img width="1096" height="742" alt="image" src="https://github.com/user-attachments/assets/a85f5934-e037-4c86-81e6-e6b3ca50b491" />
+
 
 ---
 
@@ -132,8 +141,7 @@ Add your screenshot here.
 
 Paste the public IP URL of your Virtual Machine here:
 
-`Add your URL here`
-
+http://20.219.145.67/
 ---
 
 # Submission Instructions
@@ -146,12 +154,12 @@ Paste the public IP URL of your Virtual Machine here:
 
 # Completion Checklist
 
-- [ ] Task 1: Network foundation created with public/private subnets and NSGs (Screenshots 1–3)
-- [ ] Task 2: VM provisioned and required software installed (Screenshots 4–5)
-- [ ] Task 3: EpicBook frontend and backend deployed (Screenshots 6–8)
-- [ ] Task 4: Private Azure Database for MySQL created and data imported (Screenshots 9–11)
-- [ ] Task 5: End-to-end functionality validated (Screenshots 12–13, Public IP URL)
-- [ ] No sensitive data exposed
+- [✅] Task 1: Network foundation created with public/private subnets and NSGs (Screenshots 1–3)
+- [✅] Task 2: VM provisioned and required software installed (Screenshots 4–5)
+- [✅] Task 3: EpicBook frontend and backend deployed (Screenshots 6–8)
+- [✅] Task 4: Private Azure Database for MySQL created and data imported (Screenshots 9–11)
+- [✅] Task 5: End-to-end functionality validated (Screenshots 12–13, Public IP URL)
+- [✅] No sensitive data exposed
 
 ---
 
