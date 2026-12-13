@@ -142,6 +142,7 @@ Confirm the EpicBook application loads through the VM's public IP and that viewi
 Paste the public IP URL of your Virtual Machine here:
 
 http://20.219.145.67/
+
 ---
 
 # Submission Instructions
