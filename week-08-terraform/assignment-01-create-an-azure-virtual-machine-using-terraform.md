@@ -32,7 +32,7 @@ Add your screenshot here.
 
 #### Screenshot 3 — VS Code Extensions panel showing the HashiCorp Terraform extension installed and enabled
 
-Add your screenshot here.
+<img width="1907" height="980" alt="image" src="https://github.com/user-attachments/assets/08499952-240b-4b3f-9a2e-553e042b34c3" />
 
 ---
 
