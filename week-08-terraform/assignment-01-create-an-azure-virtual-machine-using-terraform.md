@@ -87,20 +87,20 @@ Review the Terraform execution plan and provision the Azure resources.
 
 #### Screenshot 7 — Terraform plan summary showing the proposed resources
 
-<img width="960" height="293" alt="image" src="https://github.com/user-attachments/assets/1b1d58b1-4a8e-4a45-b23e-d5c20c6ac760" />
+<img width="667" height="263" alt="image" src="https://github.com/user-attachments/assets/9ff21f9a-3589-4d14-9076-2ce3249a3050" />
 
 
 ---
 
 #### Screenshot 8 — Terraform apply output showing successful completion
 
-<img width="495" height="238" alt="image" src="https://github.com/user-attachments/assets/f2e3bced-1398-4404-8c7c-f26194b9fd04" />
+<img width="586" height="226" alt="image" src="https://github.com/user-attachments/assets/87b6919d-f71d-430d-a120-9e74040225c3" />
 
 ---
 
 #### Screenshot 9 — Terraform output showing the public IP address of the VM
 
-Add your screenshot here.
+<img width="1037" height="178" alt="image" src="https://github.com/user-attachments/assets/6c35c696-b9b8-49b5-bb7f-cbee777922d9" />
 
 ### Question
 
@@ -118,7 +118,7 @@ Confirm through Azure CLI that the virtual machine was created successfully and 
 
 #### Screenshot 10 — Azure CLI output showing the deployed VM name and `VM running` status
 
-Add your screenshot here.
+<img width="1187" height="227" alt="image" src="https://github.com/user-attachments/assets/8b5ebffe-62e1-4a63-be77-57055296c3b2" />
 
 ---
 
@@ -132,7 +132,7 @@ Remove all Azure resources created by Terraform after completing the deployment 
 
 #### Screenshot 11 — Terminal showing successful `terraform destroy` completion
 
-Add your screenshot here.
+<img width="1323" height="652" alt="image" src="https://github.com/user-attachments/assets/216b0f6f-d462-4fb4-b3b5-fced23a4d73b" />
 
 ---
 
