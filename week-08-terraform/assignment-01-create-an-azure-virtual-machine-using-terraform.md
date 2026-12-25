@@ -48,13 +48,17 @@ Create a new Terraform project and define the complete Azure Virtual Machine env
 
 #### Screenshot 4 — VS Code showing the AzureRM provider configuration and resource group configuration in `main.tf`
 
-Add your screenshot here.
+<img width="1068" height="731" alt="image" src="https://github.com/user-attachments/assets/70356dca-ef3a-4200-ad09-64472086d410" />
+
 
 ---
 
 #### Screenshot 5 — VS Code showing the Linux virtual machine configuration and public IP `output` block in `main.tf`. Ensure that the VM password is hidden or redacted
 
-Add your screenshot here.
+<img width="710" height="423" alt="image" src="https://github.com/user-attachments/assets/5ae4cd0c-0f7d-446e-8edc-8efffa441522" />
+<img width="432" height="285" alt="image" src="https://github.com/user-attachments/assets/827945cb-9a8a-44f9-b16d-41bec0332c70" />
+
+
 
 ---
 
@@ -68,7 +72,8 @@ Initialize the Terraform working directory and download the required provider co
 
 #### Screenshot 6 — Terminal showing the successful `terraform init` output
 
-Add your screenshot here.
+<img width="930" height="527" alt="image" src="https://github.com/user-attachments/assets/c8fa4cec-0840-4516-9232-9a8c6cddb4c7" />
+
 
 ---
 
@@ -82,13 +87,14 @@ Review the Terraform execution plan and provision the Azure resources.
 
 #### Screenshot 7 — Terraform plan summary showing the proposed resources
 
-Add your screenshot here.
+<img width="960" height="293" alt="image" src="https://github.com/user-attachments/assets/1b1d58b1-4a8e-4a45-b23e-d5c20c6ac760" />
+
 
 ---
 
 #### Screenshot 8 — Terraform apply output showing successful completion
 
-Add your screenshot here.
+<img width="495" height="238" alt="image" src="https://github.com/user-attachments/assets/f2e3bced-1398-4404-8c7c-f26194b9fd04" />
 
 ---
 
