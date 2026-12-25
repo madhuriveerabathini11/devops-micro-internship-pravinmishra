@@ -20,13 +20,15 @@ Prepare your local environment for Terraform deployment by installing Terraform,
 
 #### Screenshot 1 — Terminal showing successful `terraform version` output
 
-Add your screenshot here.
+<img width="498" height="220" alt="image" src="https://github.com/user-attachments/assets/50349c84-2626-4b48-9379-0740d2c291ec" />
+
 
 ---
 
 #### Screenshot 2 — Terminal showing successful `az version` output
 
-Add your screenshot here.
+<img width="496" height="275" alt="image" src="https://github.com/user-attachments/assets/c0557457-b066-4134-a504-04a479884837" />
+
 
 ---
 
