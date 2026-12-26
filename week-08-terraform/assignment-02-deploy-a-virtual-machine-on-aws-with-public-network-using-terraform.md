@@ -24,7 +24,8 @@ Prepare your local environment for Terraform deployment by installing Terraform,
 
 Ensure that your full name is visible and that no AWS credentials, account IDs, or other sensitive information are exposed.
 
-Add your screenshot here.
+<img width="1052" height="502" alt="image" src="https://github.com/user-attachments/assets/7f53a58a-6c94-4558-a2fe-aa723cb1f4b1" />
+
 
 ---
 
@@ -54,7 +55,8 @@ The configuration must include:
 
 #### Screenshot 2 — VS Code showing the AWS provider configuration and VPC configuration in `main.tf`
 
-Add your screenshot here.
+<img width="815" height="692" alt="image" src="https://github.com/user-attachments/assets/bbeb6761-f18f-443b-aeee-f299e051a920" />
+
 
 ---
 
@@ -62,7 +64,7 @@ Add your screenshot here.
 
 Ensure that no AWS credentials, private keys, account IDs, or other sensitive information are visible.
 
-Add your screenshot here.
+<img width="1081" height="610" alt="image" src="https://github.com/user-attachments/assets/9fdb8926-70df-4399-aa02-95b05348c57e" />
 
 ---
 
@@ -76,7 +78,8 @@ Initialize the Terraform working directory and download the required provider co
 
 #### Screenshot 4 — Terminal showing the successful `terraform init` output
 
-Add your screenshot here.
+<img width="887" height="425" alt="image" src="https://github.com/user-attachments/assets/7e530c6e-b338-4b7d-9ce4-42c62d48aaac" />
+
 
 ---
 
@@ -90,13 +93,15 @@ Review the Terraform execution plan, provision the AWS resources, and record the
 
 #### Screenshot 5 — Terraform plan summary showing the proposed resources
 
-Add your screenshot here.
+<img width="1005" height="312" alt="image" src="https://github.com/user-attachments/assets/b9178948-e2e1-4d6e-86c6-dbab0132b54c" />
+
 
 ---
 
 #### Screenshot 6 — Terraform apply output showing successful completion
 
-Add your screenshot here.
+<img width="1050" height="288" alt="image" src="https://github.com/user-attachments/assets/1070b011-3dac-491a-b476-3f1422402fb2" />
+
 
 ---
 
@@ -138,7 +143,8 @@ Add your screenshot here.
 
 #### Screenshot 9 — Browser showing the Nginx page successfully loaded using the EC2 instance public IP
 
-Add your screenshot here.
+<img width="495" height="110" alt="image" src="https://github.com/user-attachments/assets/2f5f813e-83da-4c18-877d-48ee145af8e5" />
+
 
 ---
 
